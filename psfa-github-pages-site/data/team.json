@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Jabin Tien",
+    "role": "President",
+    "major": "Finance (intended)",
+    "year": "Freshman",
+    "linkedin": "",
+    "bio": "Leads strategy, operations, and external relations for PSFA."
+  },
+  {
+    "name": "Akshay Singh",
+    "role": "Chief Investment Officer",
+    "major": "Finance (intended)",
+    "year": "Freshman",
+    "linkedin": "",
+    "bio": "Oversees investment strategy, analyst training, and portfolio reviews."
+  },
+  {
+    "name": "Michael Jaimes",
+    "role": "Chief Financial Officer",
+    "major": "",
+    "year": "",
+    "linkedin": "",
+    "bio": "Manages budgeting, sponsorships, and financial reporting for the club."
+  },
+  {
+    "name": "TBD",
+    "role": "Chief Operating Officer",
+    "bio": "Coordinates logistics, events, and internal operations."
+  }
+]
